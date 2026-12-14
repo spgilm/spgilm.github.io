@@ -1,11 +1,10 @@
 /* Progressive enhancement: all content and links work without JavaScript. */
 (() => {
   "use strict";
-  const button = document.getElementById("print-resume");
-  if (button) {
+  document.querySelectorAll("[data-print-resume]").forEach(button => {
     button.hidden = false;
     button.addEventListener("click", () => window.print());
-  }
+  });
   if (!("IntersectionObserver" in window)) return;
   const links = [...document.querySelectorAll(".site-header nav a")];
   const targets = links.map(link => document.querySelector(link.hash)).filter(Boolean);
