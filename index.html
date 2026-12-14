@@ -10,9 +10,9 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://spgilm.github.io/">
   <title>Sean Gilmore | Résumé &amp; Portfolio</title>
-  <link rel="stylesheet" href="styles.css?v=20261214f">
-  <link rel="stylesheet" href="print.css?v=20261214f" media="print">
-  <script src="portfolio.js?v=20261214f" defer>
+  <link rel="stylesheet" href="styles.css?v=20261214g">
+  <link rel="stylesheet" href="print.css?v=20261214g" media="print">
+  <script src="portfolio.js?v=20261214g" defer>
 </script>
 </head>
 <body>
@@ -48,7 +48,8 @@
 <a class="btn secondary" href="#projects">View my work <span aria-hidden="true">↗</span>
 </a>
 </div>
-            <p class="hero-links">Massachusetts, USA <span aria-hidden="true">·</span> <a href="https://github.com/spgilm">GitHub <span aria-hidden="true">↗</span>
+            <button class="hero-print text-link" data-print-resume type="button" hidden>Print / save two-page résumé <span aria-hidden="true">↗</span></button>
+<p class="hero-links">Massachusetts, USA <span aria-hidden="true">·</span> <a href="https://github.com/spgilm">GitHub <span aria-hidden="true">↗</span>
 </a> <span aria-hidden="true">·</span> <a href="https://www.linkedin.com/in/sean-p-gilmore">LinkedIn <span aria-hidden="true">↗</span>
 </a>
 </p>
@@ -121,7 +122,7 @@
 <h2>Experience, skills &amp; education.</h2>
 <p>A career spanning application support, technology implementation and operations.</p>
 </div>
-<button class="btn secondary" id="print-resume" type="button" hidden>Print / save résumé PDF</button>
+<button class="btn secondary" id="print-resume" data-print-resume type="button" hidden>Print / save résumé PDF</button>
 </div>
           <div class="resume-grid">
             <section class="experience" aria-labelledby="career-heading">
@@ -299,6 +300,11 @@
 <p class="project-label">ACTIVE · PUBLIC PROTOTYPE</p>
 <h3>AccessFlow</h3>
 <p>Adaptive, mobile-first IDD support with visual scheduling, self-directed routines, accessible communication, configurable staff workflows and historical documentation. Automated regression checks and documented deployment.</p>
+<ul class="project-features">
+<li>Visual schedules and independent routines</li>
+<li>Accessible communication and configurable staff workflows</li>
+<li>Fictional-data sandbox, historical documentation and regression testing</li>
+</ul>
 <ul class="tags">
 <li>React</li>
 <li>Vite</li>
@@ -326,6 +332,11 @@
 <p class="project-label">ACTIVE · PUBLIC PROTOTYPE</p>
 <h3>PracticeWorld</h3>
 <p>Browser-based simulations for daily living, social communication, workplace skills and respectful staff support. Interactive rooms, branching scenarios, symbol-assisted communication and optional speech.</p>
+<ul class="project-features">
+<li>Interactive rooms and everyday activities</li>
+<li>Branching scenarios and symbol-assisted communication</li>
+<li>Keyboard-accessible controls and optional speech</li>
+</ul>
 <ul class="tags">
 <li>JavaScript</li>
 <li>AAC</li>
@@ -352,6 +363,11 @@
 <p class="project-label">DELIVERED · CLIENT APPLICATION</p>
 <h3>Cirena RNA Oligo Ordering</h3>
 <p>Production application translating complex order requirements into validated sequence inputs, Excel exports and automated email delivery. Private client source code.</p>
+<ul class="project-features">
+<li>Validated orders of up to 96 oligonucleotides</li>
+<li>Excel workbook generation and automated email delivery</li>
+<li>Client requirements, testing and deployment</li>
+</ul>
 <ul class="tags">
 <li>Node.js</li>
 <li>Express</li>
@@ -373,6 +389,10 @@
 <p class="project-label">ACADEMIC · OPEN SOURCE</p>
 <h3>ViTables</h3>
 <p>Four-person senior capstone: contributed a feature, resolved defects and developed GUI tests for a Python/PyQt application using code review and CI.</p>
+<ul class="project-features">
+<li>Feature development and defect resolution</li>
+<li>GUI tests, code review and continuous integration</li>
+</ul>
 <ul class="tags">
 <li>Python</li>
 <li>PyQt</li>
@@ -411,7 +431,7 @@
   </div>
   <!-- A compact print document, separate from the visual portfolio.
        The role entries below are copied from the same career source at authoring time. -->
-  <div class="print-view" aria-hidden="true">
+  <div class="print-view">
     <section class="print-page">
       <header class="print-header">
 <h1>Sean Gilmore</h1>
