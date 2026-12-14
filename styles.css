@@ -52,6 +52,7 @@ nav a:hover, nav a[aria-current="location"] { color: var(--primary); text-decora
 .hero h1 span { display: block; color: var(--primary); }
 .headline { font-size: clamp(1.05rem,2.1vw,1.35rem); font-weight: 650; line-height: 1.45; margin-top: 17px; max-width: 36ch; }
 .lead { color: var(--muted); font-size: 1.02rem; max-width: 62ch; margin: 16px 0 23px; }
+.hero-print { border: 0; background: none; padding: 0; margin-top: 15px; cursor: pointer; }
 .hero-links { font-size: 13px; color: var(--muted); margin-top: 18px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .hero-links a { font-weight: 650; text-decoration: none; }
 .hero-feature { background: white; border: 1px solid #dbe6e3; border-radius: 19px; padding: 29px; box-shadow: 0 12px 38px #24483b0d; }
@@ -117,6 +118,9 @@ nav a:hover, nav a[aria-current="location"] { color: var(--primary); text-decora
 .project-label { color: var(--primary-dark); font-weight: 750; font-size: 10px; letter-spacing: .085em; margin-bottom: 7px; }
 .project h3 { font-size: 1.43rem; letter-spacing: -.025em; }
 .project-body > p:not(.project-label) { font-size: 14px; color: var(--muted); margin-top: 10px; }
+.project-features { padding-left: 18px; margin: 12px 0 4px; color: #465768; font-size: 13px; }
+.project-features li { margin: 3px 0; }
+.project-features li::marker { color: var(--primary); }
 .project-body .tags { margin-bottom: 18px; }
 .project-body .actions { margin-top: auto; }
 .project-body .note { font-size: 12px !important; }
